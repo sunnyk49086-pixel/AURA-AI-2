@@ -1,0 +1,3 @@
+<resources>
+    <string name="aura_accessibility_description">AURA AI 2 uses accessibility events only to detect when a user-selected blocked app comes to the foreground and show a focus reminder. It does not read screen content.</string>
+</resources>
