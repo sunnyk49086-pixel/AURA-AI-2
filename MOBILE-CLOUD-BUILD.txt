@@ -1,0 +1,15 @@
+AURA AI 2 — MOBILE-ONLY CLOUD APK BUILD
+
+1. Sign in or create a GitHub account at https://github.com.
+2. In Chrome, open https://github.com/new and create a repository named aura-ai-2. Keep it Private if you prefer.
+3. Upload the contents of this ZIP to the repository (not the ZIP file itself). Make sure index.html, package.json and the .github folder are at the repository root. GitHub mobile upload may require enabling Desktop site in Chrome to upload folders; alternatively upload the files individually and preserve .github/workflows/android-apk.yml.
+4. Open the repository's Actions tab. If prompted, enable workflows.
+5. Select “Build AURA AI 2 Android APK”, choose Run workflow, then Run workflow.
+6. Wait for the run to finish successfully. Open the completed run and download the artifact named aura-ai-2-debug-apk. Extract it; app-debug.apk is the installable debug build.
+7. On Android, allow Chrome/Files to install unknown apps only for this APK if you trust the source. This debug APK is for testing, not Play Store release.
+
+IMPORTANT STATUS
+- This workflow builds a basic Capacitor Android wrapper of the current AURA AI 2 website. It does NOT magically add native App Blocking or DNS filtering.
+- The current source does not yet contain the native AccessibilityService app-blocking implementation or a DNS packet-filtering VpnService. Those require additional Android code, explicit user consent, and device testing. Do not advertise these protections as active until implemented and tested.
+- No signing key, Play Store release, payment processing, or production backend is included.
+- If GitHub Actions fails, open the failed job and share a screenshot of the error.
